@@ -1,0 +1,261 @@
+/* ============================================================
+   SCOPED INTERACTIVE about_abhinav.js CODE CARD
+   ============================================================ */
+.abhinav-code-card {
+  --ac-bg-card: #0f1713;
+  --ac-border-card: #1f2d26;
+  --ac-border-card-hover: #2d4437;
+  --ac-accent-lime: #b8e642;
+  --ac-accent-string: #a3e635;
+  --ac-text-key: #d1dcd5;
+  --ac-text-punct: #8fa197;
+  --ac-text-muted: #8a9b91;
+  --ac-line-num: #3a4d42;
+  --ac-pill-bg: rgba(11, 15, 13, 0.55);
+  --ac-pill-border: rgba(31, 45, 38, 0.8);
+  --ac-active-ink: #0b0f0d;
+  --ac-toolbar-bg: rgba(15, 23, 19, 0.8);
+  --ac-toolbar-hover-bg: rgba(23, 35, 29, 0.95);
+
+  position: relative;
+  width: 100%;
+  background-color: var(--ac-bg-card);
+  border: 1px solid var(--ac-border-card);
+  border-radius: 14px;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  box-shadow:
+    0 24px 60px -15px rgba(0, 0, 0, 0.7),
+    0 0 0 1px rgba(255, 255, 255, 0.02) inset;
+  transition: border-color 0.35s ease, box-shadow 0.35s ease, background-color 0.4s ease;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+[data-theme="light"] .abhinav-code-card,
+[data-theme="light"] .abhinav-code-toolbar {
+  --ac-bg-card: #121c16;
+  --ac-border-card: #24352b;
+  --ac-border-card-hover: #354e3f;
+  --ac-toolbar-bg: rgba(18, 28, 22, 0.92);
+  --ac-toolbar-hover-bg: rgba(27, 42, 33, 0.98);
+}
+
+.abhinav-code-card:hover {
+  border-color: var(--ac-border-card-hover);
+  box-shadow:
+    0 28px 65px -15px rgba(0, 0, 0, 0.78),
+    0 0 36px -12px rgba(184, 230, 66, 0.14);
+}
+
+.abhinav-code-card .ac-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.875rem 1.15rem;
+  border-bottom: 1px solid var(--ac-border-card);
+  background-color: var(--ac-bg-card);
+  gap: 0.75rem;
+}
+
+.abhinav-code-card .mac-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.2s ease;
+  cursor: default;
+  flex-shrink: 0;
+}
+.abhinav-code-card .mac-dot:hover {
+  transform: scale(1.18);
+  filter: brightness(1.12);
+}
+
+.abhinav-code-card .ac-filename {
+  font-size: 0.8rem;
+  color: var(--ac-text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  user-select: none;
+}
+
+.abhinav-code-card .tab-group {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: 9px;
+  background: var(--ac-pill-bg);
+  border: 1px solid var(--ac-pill-border);
+  flex-shrink: 0;
+}
+
+.abhinav-code-card .tab-indicator {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  left: 3px;
+  border-radius: 6px;
+  background-color: var(--ac-accent-lime);
+  box-shadow: 0 2px 12px rgba(184, 230, 66, 0.25);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), width 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 0;
+}
+
+.abhinav-code-card .tab-btn {
+  position: relative;
+  z-index: 1;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border-radius: 6px;
+  color: var(--ac-text-muted);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color 0.22s ease;
+  user-select: none;
+  font-family: inherit;
+}
+
+.abhinav-code-card .tab-btn.active {
+  color: var(--ac-active-ink);
+}
+
+.abhinav-code-card .tab-btn:not(.active):hover {
+  color: var(--ac-text-key);
+}
+
+.abhinav-code-card .tok-kw { color: var(--ac-accent-lime); font-weight: 500; }
+.abhinav-code-card .tok-ident { color: var(--ac-text-key); }
+.abhinav-code-card .tok-key { color: var(--ac-text-key); }
+.abhinav-code-card .tok-str { color: var(--ac-accent-string); }
+.abhinav-code-card .tok-punct { color: var(--ac-text-punct); }
+.abhinav-code-card .tok-plain { color: var(--ac-text-key); }
+
+.abhinav-code-card .code-body {
+  padding: 1.45rem 1.25rem 1.6rem 0.9rem;
+  min-height: 295px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow-x: auto;
+  font-size: clamp(0.74rem, 1.35vw, 0.86rem);
+  line-height: 1.85;
+  color: var(--ac-text-key);
+}
+
+@media (min-width: 640px) {
+  .abhinav-code-card .code-body {
+    padding: 1.65rem 1.75rem 1.75rem 1.25rem;
+    min-height: 318px;
+  }
+}
+
+.abhinav-code-card .code-line {
+  display: flex;
+  align-items: baseline;
+  white-space: pre;
+  min-height: 1.85em;
+}
+
+.abhinav-code-card .line-num {
+  width: 2rem;
+  flex-shrink: 0;
+  text-align: right;
+  padding-right: 1.1rem;
+  color: var(--ac-line-num);
+  user-select: none;
+  font-size: 0.78em;
+  opacity: 0;
+  transform: translateX(-3px);
+  transition: opacity 0.28s ease, transform 0.28s ease;
+}
+
+.abhinav-code-card .line-num.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.abhinav-code-card .line-content {
+  flex: 1;
+}
+
+.abhinav-code-card .typing-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.18em;
+  background-color: var(--ac-accent-lime);
+  margin-left: 1px;
+  vertical-align: -0.22em;
+  border-radius: 1px;
+  box-shadow: 0 0 8px rgba(184, 230, 66, 0.85), 0 0 14px rgba(184, 230, 66, 0.35);
+}
+
+.abhinav-code-card .typing-cursor.blink {
+  animation: acCursorBlink 1.05s steps(2, start) infinite;
+}
+
+@keyframes acCursorBlink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.abhinav-code-card .code-body::-webkit-scrollbar {
+  height: 6px;
+}
+.abhinav-code-card .code-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+.abhinav-code-card .code-body::-webkit-scrollbar-thumb {
+  background: #1f2d26;
+  border-radius: 9999px;
+}
+
+.abhinav-code-toolbar {
+  --ac-border-card: #1f2d26;
+  --ac-border-card-hover: #2d4437;
+  --ac-text-key: #d1dcd5;
+  --ac-text-muted: #8a9b91;
+  --ac-toolbar-bg: rgba(15, 23, 19, 0.8);
+  --ac-toolbar-hover-bg: rgba(23, 35, 29, 0.95);
+
+  width: 100%;
+  margin-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0 0.25rem;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.abhinav-code-toolbar .toolbar-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.78rem;
+  font-size: 0.73rem;
+  font-family: inherit;
+  color: var(--ac-text-muted);
+  background: var(--ac-toolbar-bg);
+  border: 1px solid var(--ac-border-card);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.abhinav-code-toolbar .toolbar-btn:hover {
+  color: var(--ac-text-key);
+  border-color: var(--ac-border-card-hover);
+  background: var(--ac-toolbar-hover-bg);
+}
+
+.abhinav-code-toolbar .toolbar-btn:active {
+  transform: scale(0.97);
+}

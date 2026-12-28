@@ -1,0 +1,59 @@
+/* ============================================================
+   DESIGN TOKENS & DAY/NIGHT THEME VARIABLES
+   ============================================================ */
+:root,
+[data-theme="dark"] {
+  --bg-primary: #0c130f;
+  --bg-surface: #121c16;
+  --bg-card: #121c16;
+  --bg-nav-scrolled: rgba(12, 19, 15, 0.9);
+  --border-subtle: rgba(163, 230, 53, 0.28);
+  --border-card: rgba(255, 255, 255, 0.09);
+  --text-primary: #f1f5f1;
+  --text-secondary: #a8b5ac;
+  --accent: #a3e635;
+  --accent-hover: #b8f24d;
+  --accent-ink: #0c130f;
+  --cloud-fill: rgba(203, 213, 225, 0.22);
+  --cloud-stroke: rgba(226, 232, 240, 0.14);
+  --ground-line: rgba(163, 230, 53, 0.38);
+  --btn-ghost-border: rgba(241, 245, 241, 0.28);
+  --nav-ink: #f1f5f1;
+  --nav-pill-bg: rgba(18, 28, 22, 0.65);
+  --nav-pill-border: rgba(241, 245, 241, 0.22);
+  --mtn-far: #1a2936;
+  --mtn-mid: #162a2a;
+  --mtn-near: #11231c;
+  --mtn-front: #0c1913;
+  --hero-text: #f4f7f4;
+  --hero-sub: #c6d3ca;
+  --hero-eyebrow: #a3e635;
+}
+
+[data-theme="light"] {
+  --bg-primary: #f7f6f1;
+  --bg-surface: #eeede5;
+  --bg-card: #eeede5;
+  --bg-nav-scrolled: rgba(247, 246, 241, 0.92);
+  --border-subtle: rgba(45, 90, 12, 0.32);
+  --border-card: rgba(13, 34, 24, 0.14);
+  --text-primary: #0d2218;
+  --text-secondary: #1e3d2c;
+  --accent: #2d5a0c;
+  --accent-hover: #234709;
+  --accent-ink: #ffffff;
+  --cloud-fill: rgba(255, 255, 255, 0.96);
+  --cloud-stroke: rgba(107, 143, 168, 0.18);
+  --ground-line: rgba(45, 90, 12, 0.5);
+  --btn-ghost-border: rgba(13, 34, 24, 0.3);
+  --nav-ink: #0d2218;
+  --nav-pill-bg: rgba(255, 255, 255, 0.78);
+  --nav-pill-border: rgba(13, 34, 24, 0.25);
+  --mtn-far: #6b8fa8;
+  --mtn-mid: #4a7c6f;
+  --mtn-near: #3a6e4c;
+  --mtn-front: #568c3e;
+  --hero-text: #0d2218;
+  --hero-sub: #183526;
+  --hero-eyebrow: #2d5a0c;
+}

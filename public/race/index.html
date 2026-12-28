@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Race Against Abhinav</title>
+    <style>
+      html, body, #root { margin: 0; height: 100%; background: #1b2333; }
+      #stats { display: none; pointer-events: none; position: fixed; top: 12px; left: 12px; color: #fff; white-space: pre;
+        font: 14px/1.5 system-ui, sans-serif; background: #0008; padding: 8px 12px; }
+    #hud { pointer-events: none; position: fixed; bottom: 16px; right: 16px; color: #fff; text-align: center; font: 600 16px system-ui, sans-serif; background: #0007; border-radius: 16px; padding: 8px 14px; }
+      #info { white-space: pre; }
+      #map { position: fixed; bottom: 16px; left: 16px; background: #0007; border-radius: 50%; pointer-events: none; }
+    #panel { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); color: #fff; text-align: center; font-family: system-ui, sans-serif; width: min(440px, 92vw); max-height: 92vh; overflow-y: auto; }
+      #panel:not(:empty):not(.bare) { background: #070b14cc; border: 1px solid #ffffff22; border-radius: 16px; padding: 16px 24px; box-sizing: border-box; }
+      #panel button, #panel a { display: inline-block; margin: 4px; padding: 10px 18px; font-size: 16px; color: #fff; background: #1c2740; border: 1px solid #ffffff30; border-radius: 8px; cursor: pointer; text-transform: capitalize; text-decoration: none; }
+      #panel button:hover, #panel button.on, #panel a:hover { background: #c4122f; }
+      #panel label { display: flex; gap: 12px; justify-content: center; margin: 10px; }
+      .count { font-size: 110px; text-shadow: 0 4px 24px #000; }
+      body:not(.racing) #hud, body:not(.racing) #map, body:not(.racing) #pause { display: none; }
+      #pause { position: fixed; top: 16px; right: 16px; padding: 8px 16px; color: #fff; background: #0009; border: 0; border-radius: 8px; cursor: pointer; }
+      #loading { position: fixed; inset: 0; z-index: 20; display: grid; place-content: center; gap: 12px; text-align: center; color: #fff; background: #0b101c; font: 18px system-ui, sans-serif; }
+    #stats.show { display: block; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-BDysTd9O.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script src="./config.js"></script>
+    <div id="hud"></div>
+    <canvas id="map" width="200" height="200"></canvas>
+    <div id="panel"></div>
+    <button id="pause" data-a="pause">Pause</button>
+    <div id="loading"><h1>Race Against Abhinav</h1><progress id="bar"></progress><div id="note">Building the city…</div></div>
+    <script>
+      const fail = () => {
+        const note = document.getElementById('note')
+        if (note) note.innerHTML = 'The game could not start. Check your connection and use a current browser. <button onclick="location.reload()">Try again</button>'
+      }
+      addEventListener('error', fail, true)
+      addEventListener('unhandledrejection', fail)
+      setTimeout(fail, 120000)
+    </script>
+    <div id="stats">Starting renderer…</div>
+  </body>
+</html>

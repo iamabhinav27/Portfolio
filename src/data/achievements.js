@@ -1,0 +1,36 @@
+export const ACHIEVEMENTS = [
+  {
+    badge: "RESEARCH · IEEE",
+    title: "Hyperthyroidism Prediction Using Machine Learning",
+    meta: "IEEE Research Publication · Completed 2026",
+    desc: "Authored a Conformal-Calibrated Ensemble Framework with SHAP-Guided Explainability for hyperthyroidism prediction across two clinical thyroid datasets.",
+    footerLeft: "Python · XGBoost · SHAP · Conformal Prediction",
+  },
+  {
+    badge: "CERTIFICATION · COURSERA",
+    title: "Advanced Java Concepts",
+    meta: "Edureka via Coursera · Nov 20, 2026",
+    desc: "Successfully completed the Edureka-authorized Advanced Java Concepts course on Coursera.",
+    footerLeft: "Verified Credential",
+    linkText: "Verify Certificate",
+    link: "https://coursera.org/share/6ddec8d8db27b56003cb9e245cd44787",
+  },
+  {
+    badge: "CERTIFICATION · MONGODB",
+    title: "MongoDB Node.js Developer Path for SmartBridge",
+    meta: "MongoDB, Inc. · Apr 13, 2026 · ID: MDBtx5xatq1r3",
+    desc: "Document database modeling, aggregation pipelines, and Node.js backend integration.",
+    footerLeft: "Verified Credential",
+    linkText: "Verify Certificate",
+    link: "https://learn.mongodb.com/c/2ti9vWhyRceTRDltAbDkCA",
+  },
+  {
+    badge: "SKILL BADGE · GOOGLE CLOUD",
+    title: "Prompt Design in Vertex AI",
+    meta: "Google Cloud · Machine Learning & AI",
+    desc: "Practical skills in prompt engineering and generative AI workflows in Vertex AI.",
+    footerLeft: "Verified Skill Badge",
+    linkText: "Verify Badge",
+    link: "https://www.skills.google/public_profiles/c059566c-dbcc-4924-b764-46be2cd89040/badges/29957682",
+  },
+];

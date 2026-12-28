@@ -1,0 +1,86 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 1.2s cubic-bezier(0.22, 1, 0.36, 1),
+              color 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.font-display {
+  font-family: "Space Grotesk", system-ui, sans-serif;
+}
+
+.font-mono-label {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Pill Button Consistency */
+.btn-pill-outline {
+  border-color: var(--border-subtle);
+  color: var(--accent);
+  background-color: transparent;
+}
+.btn-pill-outline:hover {
+  background-color: rgba(163, 230, 53, 0.1);
+}
+.btn-pill-solid {
+  background-color: var(--accent);
+  color: var(--accent-ink);
+}
+.btn-pill-solid:hover {
+  background-color: var(--accent-hover);
+}
+
+.navbar {
+  transition: background-color 0.4s ease, border-color 0.4s ease, backdrop-filter 0.4s ease;
+}
+.navbar.scrolled {
+  background-color: var(--bg-nav-scrolled);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-card);
+}
+[data-theme="light"] .navbar:not(.scrolled) {
+  background: rgba(255, 255, 255, 0.42);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(13, 34, 24, 0.08);
+}
+
+/* Scroll Fade Sections (visible by default fallback prevents blank screens) */
+.fade-section {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cloud-drift, .pixel-walker-track, .pixel-walker-flip, .pixel-character,
+  .pixel-shadow, .mc-arm, .mc-leg, .mc-flame-outer, .mc-flame-core {
+    animation: none !important;
+  }
+  .reveal-up, .fade-section {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}

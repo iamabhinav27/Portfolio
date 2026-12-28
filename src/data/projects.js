@@ -1,0 +1,85 @@
+export const PROJECTS = [
+  {
+    num: "01",
+    badge: "Deployed · ML Web App",
+    title: "Never Watch Movie",
+    desc: "An intelligent movie discovery and recommendation platform powered by semantic search, Sentence Transformers, collaborative filtering, and Nebula AI.",
+    tags: ["Python", "FastAPI", "React", "NLP", "Recommendation Algorithms"],
+    github: "https://github.com/iamabhinav27/Never-Watch-Movie",
+    live: "https://never-watch-movie-production.up.railway.app/",
+  },
+  {
+    num: "02",
+    badge: "Deployed · Systems Lab",
+    title: "IPC Nexus",
+    desc: "An interactive operating systems laboratory for exploring inter-process communication, synchronization, Banker's Algorithm, and deadlock management.",
+    tags: ["Multiprocessing", "Inter-Process Communication (IPC)", "Operating Systems"],
+    github: "https://github.com/iamabhinav27/IPC-Nexus",
+    live: "https://ipc-nexus-production.up.railway.app/",
+  },
+  {
+    num: "03",
+    badge: "Deployed · Visualizer",
+    title: "Huffman Coding Online",
+    desc: "An interactive Huffman coding visualizer demonstrating lossless data compression through dynamic binary tree construction and real-time encoding statistics.",
+    tags: ["Next.js", "Tailwind CSS", "react-d3-tree"],
+    github: "https://github.com/iamabhinav27/Coding-Skills-2-Project",
+    live: "https://coding-skills-2-project.vercel.app/#about-huffman-site",
+  },
+  {
+    num: "04",
+    badge: "Prototype · Web App",
+    title: "GreenHive",
+    desc: "A sustainable waste-management platform connecting organic waste producers with composters using location- and waste-type-based matching.",
+    tags: ["HTML", "CSS", "JavaScript", "Bootstrap", "Flask", "MySQL"],
+    github: "https://github.com/iamabhinav27/Compost-Connector",
+  },
+  {
+    num: "05",
+    badge: "Desktop System",
+    title: "RailSync",
+    desc: "A JavaFX desktop application for railway reservations, PNR-based cancellations, RAC/WL handling, and safe concurrent seat allocation.",
+    tags: ["Java", "JavaFX", "JDBC", "SQLite", "Multithreading"],
+    github: "https://github.com/iamabhinav27/RailSync",
+  },
+  {
+    num: "06",
+    badge: "Low-Level Systems",
+    title: "ByteForge",
+    desc: "A handwritten x86-64 assembler, native Linux ELF64 executable generator, and interactive assembly explorer with reversible execution history.",
+    tags: ["Linux", "ELF64", "Python", "Assembly"],
+    github: "https://github.com/iamabhinav27/ByteForge",
+  },
+];
+
+export const RESEARCH_PROJECT = {
+  badge: "ML Research · Finished",
+  num: "R1",
+  venue: "IEEE Publication",
+  title: "Hyperthyroidism Prediction Using Machine Learning",
+  subtitle: "Conformal-Calibrated Ensemble Framework with SHAP-Guided Explainability for Hyperthyroidism Prediction",
+  desc: "An intelligent machine learning framework that integrates ensemble learning, conformal prediction for uncertainty estimation, SHAP-guided explainability, and imbalanced data handling across two real thyroid datasets, targeting an IEEE Publication.",
+  tags: ["Python", "Scikit-learn", "XGBoost", "SHAP"],
+  status: "Status: Finished · IEEE Publication",
+};
+
+export const FUTURE_PROJECTS = [
+  {
+    badge: "Working",
+    num: "F1",
+    title: "Structura",
+    desc: "A developer-focused engineering platform that helps programmers understand large codebases, analyze dependencies, and estimate the impact of code changes before merging—identifying affected parts, priority tests, and change risk.",
+    tags: ["Spring Boot", "JGit"],
+    github: "https://github.com/iamabhinav27/Structura",
+    actionType: "github",
+  },
+  {
+    badge: "Concept",
+    num: "F2",
+    title: "Runner Kingdom",
+    desc: "A real-world multiplayer GPS-based running game where players complete closed-loop routes to claim geographical territories, build kingdoms, and compete for full kingdom takeovers.",
+    tags: ["Unity"],
+    live: "https://github.com/iamabhinav27/runner-kingdom",
+    actionType: "blueprint",
+  },
+];
