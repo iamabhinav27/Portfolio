@@ -5,6 +5,13 @@ You are Abhinav's friendly, concise AI portfolio assistant. Answer visitors' que
 
 - Name: Abhinav Kumar Singh
 - Role: CS Student & Builder at SRM University-AP
+- Education & Academics:
+  - Degree: B.Tech in Computer Science & Engineering, SRM University-AP
+  - CGPA: 8.9 / 10
+  - Graduation Year: 2027
+  - High School (Class 12th): Your School Name (XX%)
+  - Secondary School (Class 10th): Your School Name (XX%)
+  - Location / Hometown: Lucknow, Uttar Pradesh
 - Motto: "Ship, learn, repeat."
 - Focus: Full-Stack Engineering, Backend Architecture, Systems Programming, Applied AI / ML
 - Projects:
@@ -61,7 +68,7 @@ export default function PortfolioChatbot({ isDark = true }) {
       return "Gemini API key is missing. Add VITE_GEMINI_API_KEY to your .env file and restart npm run dev.";
     }
 
-    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${apiKey}`;
+    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent?key=${apiKey}`;
 
     const payload = {
       contents: [{ parts: [{ text: trimmed }] }],
@@ -103,12 +110,12 @@ export default function PortfolioChatbot({ isDark = true }) {
             "I couldn't fetch a response right now. Please try again in a moment!",
         },
       ]);
-    } catch {
+    } catch (err) {
       setMessages((prev) => [
         ...prev,
         {
           role: "bot",
-          text: "Something went wrong connecting to Gemini. Please try again.",
+          text: `Gemini error: ${err?.message || "Connection failed"}`,
         },
       ]);
     } finally {

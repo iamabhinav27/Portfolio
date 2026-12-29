@@ -164,3 +164,186 @@ footer {
   background-image: none !important;
 }
 
+
+/* Keep footer links clear of the floating Ask Abhinav AI button */
+footer {
+  padding-right: 13.5rem !important;
+}
+
+@media (max-width: 768px) {
+  footer {
+    padding-right: 1.5rem !important;
+    padding-bottom: 5.5rem !important;
+  }
+}
+
+/* Blend about_abhinav.js code card with Day theme (keeps Night theme unchanged) */
+html[data-theme="light"] .code-card,
+html[data-theme="day"] .code-card {
+  background-color: #f2efe6 !important;
+  border-color: rgba(20, 34, 29, 0.14) !important;
+}
+
+html[data-theme="light"] .code-card-header,
+html[data-theme="day"] .code-card-header {
+  background-color: #e8e4d8 !important;
+  border-bottom: 1px solid rgba(20, 34, 29, 0.10) !important;
+}
+
+html[data-theme="light"] .code-card pre,
+html[data-theme="day"] .code-card pre {
+  color: #1e2924 !important;
+}
+
+html[data-theme="light"] .code-tab-active,
+html[data-theme="day"] .code-tab-active {
+  background-color: #2c5e2e !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="light"] .code-tab-idle,
+html[data-theme="day"] .code-tab-idle {
+  color: #4e5d56 !important;
+}
+
+html[data-theme="light"] .tok-kw,
+html[data-theme="day"] .tok-kw { color: #7e22ce !important; }
+html[data-theme="light"] .tok-str,
+html[data-theme="day"] .tok-str { color: #1f642c !important; }
+html[data-theme="light"] .tok-num,
+html[data-theme="day"] .tok-num { color: #c2410c !important; }
+html[data-theme="light"] .tok-key,
+html[data-theme="day"] .tok-key { color: #1d4ed8 !important; }
+html[data-theme="light"] .tok-com,
+html[data-theme="day"] .tok-com { color: #64748b !important; }
+
+/* Blend about_abhinav.js box with Day theme (Night theme untouched) */
+html[data-theme="light"] .abhinav-code-card,
+html[data-theme="day"] .abhinav-code-card {
+  background-color: #f2efe6 !important;
+  border-color: rgba(20, 34, 29, 0.14) !important;
+  box-shadow: 0 18px 40px rgba(20, 34, 29, 0.08) !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .ac-header,
+html[data-theme="day"] .abhinav-code-card .ac-header {
+  background-color: #e8e4d8 !important;
+  border-bottom: 1px solid rgba(20, 34, 29, 0.10) !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .ac-filename,
+html[data-theme="day"] .abhinav-code-card .ac-filename {
+  color: #4e5d56 !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .code-body,
+html[data-theme="day"] .abhinav-code-card .code-body {
+  background-color: #f2efe6 !important;
+  color: #1e2924 !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .line-num,
+html[data-theme="day"] .abhinav-code-card .line-num {
+  color: rgba(20, 34, 29, 0.35) !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .tab-group,
+html[data-theme="day"] .abhinav-code-card .tab-group {
+  background-color: rgba(20, 34, 29, 0.06) !important;
+  border-color: rgba(20, 34, 29, 0.10) !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .tab-btn,
+html[data-theme="day"] .abhinav-code-card .tab-btn {
+  color: #4e5d56 !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .tab-btn.active,
+html[data-theme="day"] .abhinav-code-card .tab-btn.active {
+  color: #14221d !important;
+}
+
+html[data-theme="light"] .abhinav-code-toolbar .toolbar-btn,
+html[data-theme="day"] .abhinav-code-toolbar .toolbar-btn {
+  background-color: #ece9e0 !important;
+  color: #14221d !important;
+  border-color: rgba(20, 34, 29, 0.14) !important;
+}
+
+/* Crisp Day-theme text & syntax contrast inside about_abhinav.js */
+html[data-theme="light"] .abhinav-code-card .code-body,
+html[data-theme="day"] .abhinav-code-card .code-body,
+html[data-theme="light"] .abhinav-code-card .line-content,
+html[data-theme="day"] .abhinav-code-card .line-content {
+  color: #14221d !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .line-content > span,
+html[data-theme="day"] .abhinav-code-card .line-content > span {
+  color: #1e2924 !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .tok-kw,
+html[data-theme="day"] .abhinav-code-card .tok-kw {
+  color: #7e22ce !important;
+  font-weight: 600;
+}
+
+html[data-theme="light"] .abhinav-code-card .tok-key,
+html[data-theme="day"] .abhinav-code-card .tok-key {
+  color: #1d4ed8 !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .tok-str,
+html[data-theme="day"] .abhinav-code-card .tok-str {
+  color: #1f642c !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .tok-num,
+html[data-theme="day"] .abhinav-code-card .tok-num {
+  color: #c2410c !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .tok-com,
+html[data-theme="day"] .abhinav-code-card .tok-com {
+  color: #64748b !important;
+}
+
+/* Crisp Day-theme text & syntax contrast inside about_abhinav.js */
+html[data-theme="light"] .abhinav-code-card .code-body,
+html[data-theme="day"] .abhinav-code-card .code-body,
+html[data-theme="light"] .abhinav-code-card .line-content,
+html[data-theme="day"] .abhinav-code-card .line-content {
+  color: #14221d !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .line-content > span,
+html[data-theme="day"] .abhinav-code-card .line-content > span {
+  color: #1e2924 !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .tok-kw,
+html[data-theme="day"] .abhinav-code-card .tok-kw {
+  color: #7e22ce !important;
+  font-weight: 600;
+}
+
+html[data-theme="light"] .abhinav-code-card .tok-key,
+html[data-theme="day"] .abhinav-code-card .tok-key {
+  color: #1d4ed8 !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .tok-str,
+html[data-theme="day"] .abhinav-code-card .tok-str {
+  color: #1f642c !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .tok-num,
+html[data-theme="day"] .abhinav-code-card .tok-num {
+  color: #c2410c !important;
+}
+
+html[data-theme="light"] .abhinav-code-card .tok-com,
+html[data-theme="day"] .abhinav-code-card .tok-com {
+  color: #64748b !important;
+}
